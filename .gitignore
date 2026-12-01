@@ -1,0 +1,5 @@
+# Puzzle inputs
+input.txt
+
+# Rust build output
+**/target/
