@@ -1,5 +1,8 @@
 # Puzzle inputs
 input.txt
 
+# cookies for curling input
+cookies.txt
+
 # Rust build output
 **/target/
