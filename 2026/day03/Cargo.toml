@@ -1,0 +1,11 @@
+[package]
+name = "day03"
+version = "0.1.0"
+edition = "2024"
+default-run = "2026day03"
+
+[[bin]]
+name = "2026day03"
+path = "solution.rs"
+
+[dependencies]
